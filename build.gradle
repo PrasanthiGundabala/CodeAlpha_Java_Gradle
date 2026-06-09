@@ -1,0 +1,22 @@
+plugins {
+    id 'java'
+}
+
+group = 'com.codealpha'
+version = '1.0'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    implementation 'org.apache.commons:commons-lang3:3.18.0'
+}
+
+jar {
+    manifest {
+        attributes(
+            'Main-Class': 'App'
+        )
+    }
+}
